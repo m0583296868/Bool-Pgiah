@@ -1,0 +1,8 @@
+<div class="marks">
+    @for(n of arrMarks;track n)
+    {
+        <div class="bb">
+        @for( y of n;track y){
+        <div  [style]="{'background-color':arrColorMarks[y]}" class="o"></div>
+    }</div>}
+</div>

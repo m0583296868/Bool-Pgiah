@@ -1,0 +1,13 @@
+<div class="board">
+
+       @for(n of arrBoard;track n){
+              <div class="bb">
+                  @for(num of n; track num){
+                     <div  [style]="{'background-color':arrBoardColor[num]}" class="o"></div>
+                  }
+             </div>  <br> 
+          }
+          
+
+
+</div>

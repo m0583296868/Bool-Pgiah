@@ -1,0 +1,28 @@
+.o {
+  border-radius: 100%;
+  height: 2.5vh;
+  width: 1.2vw;
+  margin: 1.7%;
+  border: solid rgb(145, 145, 145);
+}
+
+.marks {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 10%;
+  position: relative;
+  top: 1%;
+  right: 10%;
+  height: 94%;
+}
+
+.bb {
+  display: flex;
+  flex-direction: row;
+  justify-content: right;
+  margin: 5%;
+  width: 20vw;
+  height: 70%;
+}
